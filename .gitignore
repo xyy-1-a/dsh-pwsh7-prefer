@@ -1,0 +1,8 @@
+node_modules/
+backups/
+scratch/
+*.log
+*.tmp-*
+status*.json
+.DS_Store
+Thumbs.db
