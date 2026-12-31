@@ -147,6 +147,16 @@ pwsh.exe -NoLogo -NoProfile -NonInteractive -EncodedCommand <UTF-16LE Base64 脚
 winget install --id Microsoft.PowerShell --exact --source winget
 ```
 
+### 方式 0：从 npm 安装（包已发布后）
+
+在 DSH 插件页点「添加插件」，输入包名 **`dsh-pwsh7-prefer`** 即可；或用 CLI：
+
+```powershell
+dsh plugin --profile desktop add dsh-pwsh7-prefer
+```
+
+> 如果 DSH 使用 npmmirror 镜像且刚发布不久提示找不到，等镜像同步几分钟，或把安装源切到 npm 官方源后重试。
+
 ### 方式 A：仓库自带脚本（推荐，无 pnpm 全量重装副作用）
 
 在插件目录（下称 `<插件目录>`，即本仓库 clone/下载后的目录）执行：

@@ -1,0 +1,20 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        node-version: [20.x, 22.x]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      # integration.real.test.mjs 需要本机安装 DeepSeek Harness 并通过 DSH_APP_ROOT 指定，
+      # CI 环境没有 DSH，会自动跳过；这里运行单元测试与安装/卸载脚本测试。
+      - run: node --test tests/unit.test.mjs tests/install-scripts.test.mjs
