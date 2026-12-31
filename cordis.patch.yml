@@ -1,0 +1,6 @@
+# dsh-pwsh7-prefer 组合层：注册 Host 侧插件行。
+# 不写 config 时使用 src/config.js 中的默认配置；在 profile 的 cordis.patch.yml
+# 用同一 id（pwsh7-prefer）覆盖 config 即可调整参数。
+- insert:
+    - id: pwsh7-prefer
+      name: dsh-pwsh7-prefer

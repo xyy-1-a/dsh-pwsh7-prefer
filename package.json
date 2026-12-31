@@ -1,0 +1,53 @@
+{
+  "name": "dsh-pwsh7-prefer",
+  "version": "0.2.0",
+  "description": "DeepSeek Harness 插件：自动探测并验证 PowerShell 7（pwsh，优先官方 MSI/MSIX 安装），让 Agent 的 shell 命令优先在 PowerShell 7 上执行，未找到或失效时自动回退。",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xyy-1-a/dsh-pwsh7-prefer.git"
+  },
+  "homepage": "https://github.com/xyy-1-a/dsh-pwsh7-prefer#readme",
+  "bugs": {
+    "url": "https://github.com/xyy-1-a/dsh-pwsh7-prefer/issues"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "powershell",
+    "pwsh"
+  ],
+  "scripts": {
+    "test": "node --test tests/unit.test.mjs tests/install-scripts.test.mjs tests/integration.real.test.mjs",
+    "test:unit": "node --test tests/unit.test.mjs tests/install-scripts.test.mjs"
+  },
+  "engines": {
+    "dsh": ">=0.2.0",
+    "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "win32"
+      ]
+    }
+  }
+}

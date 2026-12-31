@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PowerShell 7 优先执行器",
+    "description": "自动探测并验证 PowerShell 7（pwsh.exe），让 pwsh 工具与 Agent 命令优先运行在 PowerShell 7 上；未安装或运行失效时自动回退并调整提示词语法指引。"
+  }
+}

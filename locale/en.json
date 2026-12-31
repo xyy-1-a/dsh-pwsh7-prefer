@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prefer PowerShell 7",
+    "description": "Detects and verifies a working PowerShell 7 (pwsh.exe) and binds the pwsh shell executor to it so agent commands run on PowerShell 7 first, with automatic fallback and matching prompt guidance."
+  }
+}
